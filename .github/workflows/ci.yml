@@ -107,7 +107,7 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - name: Rust ${{ env.RUST_VERSION }}
-        uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # v1
+        uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # v1
         with:
           toolchain: ${{ env.RUST_VERSION }}
       - name: Match the GitHub-hosted optional tool surface
@@ -150,7 +150,7 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - name: Rust ${{ env.RUST_VERSION }}
-        uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # v1
+        uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # v1
         with:
           toolchain: ${{ env.RUST_VERSION }}
       - name: The native engine
@@ -196,7 +196,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Rust ${{ env.RUST_VERSION }}
-        uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # v1
+        uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # v1
         with:
           toolchain: ${{ env.RUST_VERSION }}
       - name: The native engine
@@ -249,7 +249,7 @@ jobs:
         with:
           node-version: ${{ matrix.node }}
       - name: Rust ${{ env.RUST_VERSION }} with WebAssembly
-        uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # v1
+        uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # v1
         with:
           toolchain: ${{ env.RUST_VERSION }}
           targets: wasm32-unknown-unknown
@@ -331,7 +331,7 @@ jobs:
         with:
           python-version: "3.10"
       - name: Rust ${{ env.RUST_VERSION }} with WebAssembly
-        uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # v1
+        uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # v1
         with:
           toolchain: ${{ env.RUST_VERSION }}
           targets: wasm32-unknown-unknown
